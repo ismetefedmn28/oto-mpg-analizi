@@ -4,7 +4,7 @@
 **Öğrenci No:** 24 LITT 042  
 **Ders:** Veri Analizinde Bilgisayar Programlama 2
 
-🔗 **Canlı Rapor:** https://KULLANICI-ADI.github.io/oto-mpg-analizi/
+🔗 **Canlı Rapor:** https://ismetefedmn28.github.io/oto-mpg-analizi/
 
 > Yukarıdaki URL'yi kendi GitHub kullanıcı adınla değiştir.
 
